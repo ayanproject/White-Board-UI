@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Live Whiteboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Live Whiteboard</h2>
+
+    <div class="toolbar">
+        <button id="clearBtn">Clear</button>
+        <input type="color" id="colorPicker" value="#000000">
+    </div>
+
+    <canvas id="whiteboard"></canvas>
+
+    <!-- SockJS + STOMP -->
+    <script src="https://cdn.jsdelivr.net/npm/sockjs-client@1/dist/sockjs.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/stompjs@2.3.3/lib/stomp.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>
